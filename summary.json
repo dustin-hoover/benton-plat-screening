@@ -73,19 +73,19 @@
   ]
  },
  "extra": {
-  "total": 13486,
-  "screened": 13486,
+  "total": 13506,
+  "screened": 13506,
   "status": {
-   "OK": 13464,
+   "OK": 13484,
    "DOWNLOAD_FAILED": 7,
    "NO_TEXT": 15
   },
-  "shows_easements": 10353,
-  "shows_utility_easement": 880,
+  "shows_easements": 10373,
+  "shows_utility_easement": 896,
   "by_type_with_ue": [
    [
     "UNINDEXED",
-    523
+    524
    ],
    [
     "STATE FILED PLAT",
@@ -97,26 +97,30 @@
    ],
    [
     "TRACT SPLIT",
-    4
+    6
+   ],
+   [
+    "PROPERTY LINE ADJUSTMENT",
+    3
    ],
    [
     "LOT SPLIT",
     3
    ],
    [
+    "TRACT SPLIT SURVEY",
+    2
+   ],
+   [
+    "SURVEY",
+    2
+   ],
+   [
     "FINAL PLAT",
     2
    ],
    [
-    "PROPERTY LINE ADJUSTMENT",
-    1
-   ],
-   [
     "TRACT SPLIT PLAT",
-    1
-   ],
-   [
-    "TRACT SPLIT SURVEY",
     1
    ],
    [
@@ -132,15 +136,11 @@
     1
    ],
    [
+    "LOT LINE ADJUSTMENT PLAT",
+    1
+   ],
+   [
     "BOUNDARY SURVEY",
-    1
-   ],
-   [
-    "MINOR SUBDIVISION",
-    1
-   ],
-   [
-    "CORRECTION SURVEY",
     1
    ]
   ]
