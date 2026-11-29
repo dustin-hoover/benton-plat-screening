@@ -73,15 +73,15 @@
   ]
  },
  "extra": {
-  "total": 13506,
-  "screened": 13506,
+  "total": 13515,
+  "screened": 13515,
   "status": {
-   "OK": 13484,
+   "OK": 13493,
    "DOWNLOAD_FAILED": 7,
    "NO_TEXT": 15
   },
-  "shows_easements": 10373,
-  "shows_utility_easement": 896,
+  "shows_easements": 10382,
+  "shows_utility_easement": 897,
   "by_type_with_ue": [
    [
     "UNINDEXED",
@@ -124,6 +124,10 @@
     1
    ],
    [
+    "MAJOR SUBDIVISION",
+    1
+   ],
+   [
     "LOT LINE ADJUSTMENT",
     1
    ],
@@ -137,10 +141,6 @@
    ],
    [
     "LOT LINE ADJUSTMENT PLAT",
-    1
-   ],
-   [
-    "BOUNDARY SURVEY",
     1
    ]
   ]
