@@ -1430,10 +1430,10 @@
   "low_or_no_text_count": 1827
  },
  "extra": {
-  "total": 13515,
-  "screened": 13515,
+  "total": 13520,
+  "screened": 13520,
   "unscreened": 0,
-  "complete": 13464,
+  "complete": 13469,
   "incomplete": {
    "pages_degraded_after_retry:1": 40,
    "download_failed": 7,

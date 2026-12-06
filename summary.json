@@ -73,15 +73,15 @@
   ]
  },
  "extra": {
-  "total": 13515,
-  "screened": 13515,
+  "total": 13520,
+  "screened": 13520,
   "status": {
-   "OK": 13493,
+   "OK": 13498,
    "DOWNLOAD_FAILED": 7,
    "NO_TEXT": 15
   },
-  "shows_easements": 10382,
-  "shows_utility_easement": 897,
+  "shows_easements": 10387,
+  "shows_utility_easement": 898,
   "by_type_with_ue": [
    [
     "UNINDEXED",
@@ -97,7 +97,7 @@
    ],
    [
     "TRACT SPLIT",
-    6
+    7
    ],
    [
     "PROPERTY LINE ADJUSTMENT",
